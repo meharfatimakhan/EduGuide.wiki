@@ -25,6 +25,8 @@ Find the latest educational resources for all universities! Search and upload qu
 
 # HOW TO SET UP ENVIRONMENT
 
+## Installing Node.js and npm 
+
 Visit nodejs.org
 
 Download the LTS Version.
@@ -37,10 +39,21 @@ Open the terminal or command prompt.
 
 Now check whether nodejs installed properly or not:
 
-Type => node -v
+Write: node -v
 
 This will give the version of node if it installed correctly.
 
-Type => npm -v
+Write: npm -v
 
 This will give the version of node package manager.
+
+## Install Express globally 
+
+Open terminal.
+
+Write command: npm install -g express
+
+Now check whether it installed correctly or not by writing: express –version
+
+## Install MongoDB 
+
